@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>مطعم فاخر</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@300;400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <!-- الهيدر -->
+    <header class="header">
+        <div class="logo" >مطعم لونتراكت </div>
+        <nav>
+            <a href="#">الرئيسية</a>
+            <a href="#menu">المنيو</a>
+            <a href="#about">من نحن</a>
+            <a href="#contact">اتصل بنا</a>
+        </nav>
+    </header>
+
+    <!-- قسم الهيرو -->
+    <section class="hero">
+        <div class="hero-content">
+            <h1>أهلاً بك في مطعم الذوق الرفيع</h1>
+            <p>أفضل الأطباق الشرقية والغربية بخدمة راقية ومذاق لا يُنسى</p>
+            <a href="#menu" class="btn">اكتشف المنيو</a>
+        </div>
+    </section>
+
+    <!-- قسم المنيو -->
+    <section class="menu" id="menu">
+        <h2 class="section-title">قائمة الطعام</h2>
+
+        <div class="menu-container">
+
+           <div class="menu-item" data-name="برغر اللحم" data-price="15">
+    <h3>برغر اللحم</h3>
+    <p>لحم طازج مع صوص خاص وخضار طازجة.</p>
+    <span class="price">15$</span>
+    <button class="add-to-cart">أضف إلى السلة</button>
+</div>
+
+<div class="menu-item" data-name="بيتزا مخلوطة" data-price="12">
+    <h3>بيتزا مخلوطة</h3>
+    <p>جبن موزاريلا مع صوص الطماطم وإضافات متنوعة.</p>
+    <span class="price">12$</span>
+    <button class="add-to-cart">أضف إلى السلة</button>
+</div>
+
+<div class="menu-item" data-name="باستا ألفريدو" data-price="18">
+    <h3>باستا ألفريدو</h3>
+    <p>باستا كريمية مع دجاج وصوص خاص.</p>
+    <span class="price">18$</span>
+    <button class="add-to-cart">أضف إلى السلة</button>
+</div>
+
+
+        </div>
+    </section>
+
+    <!-- قسم about us  -->
+     <section class="about" id="about">
+    <div class="about-content">
+        <h2>من نحن</h2>
+        <p>
+            مطعمنا يقدم أفضل الأطباق المحضّرة بعناية، باستخدام مكوّنات طازجة 
+            ووصفات أصيلة. نسعى دائماً لتقديم تجربة طعام تجمع بين الجودة والذوق 
+            الرفيع، في أجواء مريحة وراقية ترضي جميع أذواق زبائننا.
+        </p>
+    </div>
+
+    <div class="about-image">
+        <img src="images/caption.jpg" alt="لونتراكت">
+    </div>
+</section>
+
+
+    <!-- الفوتر -->
+    <footer class="footer" id="contact">
+        <p>© 2025 — جميع الحقوق محفوظة | مطعم الذوق الرفيع</p>
+    </footer>
+<div class="cart">
+    <button id="toggle-cart" class="cart-toggle">
+    🛒 سلة الطلبات
+</button>
+
+    <h3>🛒 سلة الطلبات</h3>
+    <ul id="cart-items"></ul>
+    <p><strong>المجموع: </strong><span id="total">0</span>$</p>
+    <button id="clear-cart">تفريغ السلة</button>
+</div>
+<div class="checkout">
+    <h3>📝 إتمام الطلب</h3>
+
+    <form id="checkout-form">
+        <input type="text" id="customer-name" placeholder="الاسم الكامل" required>
+        <input type="tel" id="customer-phone" placeholder="رقم الهاتف" required>
+        <input type="text" id="customer-address" placeholder="العنوان" required>
+
+        <button type="submit">تأكيد الطلب</button>
+    </form>
+
+    <p id="order-message"></p>
+</div>
+
+<script src="js/script.js"></script>
+
+
+</body>
+</html>

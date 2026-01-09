@@ -1,0 +1,345 @@
+body {
+    margin: 0;
+    padding: 0;
+    background-color: #000; /* خلفية سوداء */
+    color: #d4af37; /* ذهبي */
+    font-family: "Tajawal", sans-serif;
+     padding-right: 300px;   /* مساحة للعمود الجانبي */
+   
+
+}
+
+
+
+/* الهيدر */
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px;
+    background: #111;
+    border-bottom: 1px solid #444;
+}
+.header .logo {
+    font-size: 24px;
+    font-weight: 700;
+    color: #d4af37;
+}
+nav a {
+    margin-left: 20px;
+    text-decoration: none;
+    color: #d4af37;
+    font-weight: 400;
+}
+nav a:hover {
+    color: #fff;
+}
+
+/* قسم الهيرو */
+.hero {
+    height: 90vh;
+    background-color: #000;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 40px;
+}
+.hero-content h1 {
+    font-size: 48px;
+    margin-bottom: 10px;
+}
+.hero-content p {
+    font-size: 20px;
+    margin-bottom: 20px;
+}
+.btn {
+    padding: 12px 25px;
+    font-size: 18px;
+    background: #d4af37;
+    color: #000;
+    text-decoration: none;
+    border-radius: 5px;
+}
+.btn:hover {
+    background: #fff;
+}
+
+/* المنيو */
+.menu {
+    padding: 80px 20px;
+    text-align: center;
+}
+.section-title {
+    font-size: 36px;
+    margin-bottom: 40px;
+}
+.menu-container {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    flex-wrap: wrap;
+}
+.menu-item {
+    background: #111;
+    padding: 25px;
+    width: 260px;
+    border-radius: 10px;
+    border: 1px solid #333;
+}
+.menu-item h3 {
+    font-size: 22px;
+    margin-bottom: 10px;
+}
+.menu-item p {
+    font-size: 16px;
+    color: #ccc;
+    margin-bottom: 15px;
+}
+.price {
+    font-size: 20px;
+    color: #d4af37;
+    font-weight: bold;
+}
+
+/* من نحن */
+.about {
+    padding: 70px 20px;
+    text-align: center;
+    background: #111;
+    border-top: 1px solid #444;
+    border-bottom: 1px solid #444;
+}
+.about p {
+    width: 70%;
+    margin: auto;
+    color: #ccc;
+    font-size: 18px;
+}
+
+/* الفوتر */
+.footer {
+    padding: 20px;
+    text-align: center;
+    background: #000;
+    color: #555;
+    font-size: 14px;
+}
+.about {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 80px 10%;
+    background: #111; /* خلفية داكنة راقية */
+    gap: 40px;
+}
+
+.about-content {
+    flex: 1;
+    color: #fff;
+}
+
+.about-content h2 {
+    font-size: 40px;
+    color: #d4a850; /* ذهبي */
+    margin-bottom: 20px;
+}
+
+.about-content p {
+    line-height: 1.8;
+    font-size: 18px;
+    opacity: 0.9;
+}
+
+.about-image {
+    flex: 1;
+}
+
+.about-image img {
+    width: 100%;
+    border-radius: 15px;
+    box-shadow: 0 0 20px rgba(212, 168, 80, 0.3); /* ظل ذهبي خفيف */
+}
+
+/* للموبايل */
+@media (max-width: 768px) {
+    .about {
+        flex-direction: column;
+        text-align: center;
+    }
+}
+
+.add-to-cart {
+    margin-top: 10px;
+    padding: 8px 15px;
+    background: #c59d5f;
+    border: none;
+    color: white;
+    cursor: pointer;
+    border-radius: 5px;
+}
+
+.add-to-cart:hover {
+    background: #a88245;
+}
+
+
+
+
+
+.cart button:hover {
+    background: #a88245;
+}
+
+#cart-items li {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin: 5px 0;
+}
+
+
+/* ===== تصميم احترافي للسلة ===== */
+.cart {
+    position: fixed;
+    top: 80px;
+    right: -320px;   /* مخفية خارج الشاشة */
+    width: 280px;
+    max-height: calc(100vh - 100px);
+    background: linear-gradient(145deg, #1a1a1a, #0f0f0f);
+    color: white;
+    padding: 15px;
+    border-radius: 16px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.6);
+    font-family: 'Tajawal', sans-serif;
+    border: 1px solid rgba(255, 215, 0, 0.15);
+    overflow-y: auto;
+    z-index: 1000;
+    transition: right 0.4s ease;
+}
+
+
+
+
+.cart h3,
+.checkout h3 {
+    font-size: 16px;
+    color: #d4af37;
+    text-align: center;
+    margin-bottom: 8px;
+}
+
+#cart-items li {
+    font-size: 13px;
+    padding: 5px 8px;
+    background: rgba(255,255,255,0.05);
+    border-radius: 6px;
+    margin-bottom: 5px;
+}
+.cart p {
+    text-align: center;
+    font-weight: bold;
+    margin-top: 10px;
+    color: #d4af37;
+}
+
+.cart button,
+.checkout button {
+    padding: 7px;
+    font-size: 13px;
+    background: #d4af37;
+    color: black;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+
+.cart button:hover {
+    background: #b8962e;
+}
+
+/* ===== تصميم احترافي لنموذج إتمام الطلب ===== */
+.checkout {
+    margin-top: 15px;
+    background: linear-gradient(145deg, #1a1a1a, #0f0f0f);
+    color: white;
+    padding: 15px;
+    border-radius: 14px;
+    box-shadow: inset 0 0 0 1px rgba(255, 215, 0, 0.15);
+    font-family: 'Tajawal', sans-serif;
+}
+
+
+
+.checkout h3 {
+    font-size: 16px;
+    color: #d4af37;
+    text-align: center;
+    margin-bottom: 8px;
+}
+
+.checkout input {
+    padding: 8px;
+    font-size: 13px;
+    border-radius: 6px;
+}
+
+.checkout input::placeholder {
+    color: #aaa;
+}
+
+.checkout input:focus {
+    outline: none;
+    border: 1px solid #d4af37;
+    background: rgba(255,255,255,0.12);
+}
+
+.checkout button {
+    width: 100%;
+    padding: 10px;
+    background: #d4af37;
+    color: black;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: bold;
+    font-size: 15px;
+}
+
+.checkout button:hover {
+    background: #b8962e;
+}
+
+#order-message {
+    margin-top: 10px;
+    font-size: 14px;
+    text-align: center;
+}
+.cart-toggle {
+    position: fixed;
+    top: 120px;
+    right: 10px;
+    background: #d4af37;
+    color: black;
+    border: none;
+    padding: 10px 14px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-family: 'Tajawal', sans-serif;
+    font-weight: bold;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.4);
+    z-index: 1100;
+}
+
+.cart-toggle:hover {
+    background: #b8962e;
+}
+.cart.open {
+    right: 10px;   /* تظهر داخل الشاشة */
+}
+
+
+
+
